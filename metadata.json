@@ -1,0 +1,6 @@
+{
+  "name": "Mary - Smart Shopping Assistant AI",
+  "description": "Friendly and smart AI shopping companion in Hindi, Hinglish & English for product discovery, comparisons, budget deals, size guides, and order tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
